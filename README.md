@@ -1,1 +1,1 @@
-# web-eccomerce-llm
+# Trilha 1: web e eccomerce
